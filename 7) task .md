@@ -12,15 +12,18 @@ Build an employee card using f-strings in this format:
 
 Employee: [full_name] | Age: [employee_age] | Position: [position] | Salary: $[salary] | Dept: [department] | Year: [year_code] | Initials: [initials] | ID: [last_three]
 
-# Employee Card Generator (String Slicing + f-strings Practice)
-
 first_name = 'John'
 last_name = 'Doe'
-employee_age = 28
-position = "Data Analyst"
-salary = 75000
 
 full_name = first_name + ' ' + last_name
+
+address = '123 Main Street'
+address += ', Apartment 4B'
+
+employee_age = 28
+
+position = "Data Analyst"
+salary = 75000
 
 employee_code = 'DEV-2026-JD-001'
 
