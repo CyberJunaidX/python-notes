@@ -12,6 +12,7 @@ Build an employee card using f-strings in this format:
 
 Employee: [full_name] | Age: [employee_age] | Position: [position] | Salary: $[salary] | Dept: [department] | Year: [year_code] | Initials: [initials] | ID: [last_three]
 
+```python
 first_name = 'John'
 last_name = 'Doe'
 
@@ -35,3 +36,4 @@ last_three = employee_code[-3:]
 employee_card = f"Employee: {full_name} | Age: {employee_age} | Position: {position} | Salary: ${salary} | Dept: {department} | Year: {year_code} | Initials: {initials} | ID: {last_three}"
 
 print(employee_card)
+````
