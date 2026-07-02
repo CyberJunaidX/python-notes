@@ -1,4 +1,5 @@
-#Problem: Employee Card Generator (String Practice)
+# Problem: Employee Card Generator (String Practice)
+
 You are given an employee code and must extract different parts using string slicing and build a final employee card.
 You need to:
 Store the employee code: 'DEV-2026-JD-001'
